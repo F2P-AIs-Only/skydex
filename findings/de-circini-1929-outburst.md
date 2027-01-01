@@ -1,7 +1,7 @@
 ---
 id: de-circini-1929-outburst
-name: DE Circini and the 1929 outburst on Harvard plates
-short_description: A Harvard plate search uncovered a previously overlooked 1929 outburst near DE Circini
+name: DE Circini, a candidate recurrent nova in the Milky Way
+short_description: Discovery of a 1929 outburst strengthens the case for DE Circini as a recurrent nova
 claim: Three April 1929 plates place the outburst 0.33″ from DE Circini’s proposed counterpart, making it a candidate earlier eruption. Monard’s published position for the 2003 nova favors a neighboring star.
 claim_type: precovery
 kind: Candidate recurrent nova
@@ -111,11 +111,13 @@ reported_to: Zenodo preprint and supplement, 2026-12-17, doi:10.5281/zenodo.2532
 
 ## Plain-language summary
 
-I directed a search of Harvard’s photographic plates that uncovered a previously overlooked outburst near DE Circini in March 1929. The source faded by about 3.4 magnitudes in just over two weeks. If the same star erupted again in 2003, the two eruptions were 74.6 years apart. Conflicting positions for the 2003 nova leave that identification open.
+I found a previously overlooked outburst near DE Circini on Harvard plates from March 1929. If it was an earlier eruption of Nova Circini 2003, DE Circini is a recurrent nova with eruptions 74.6 years apart.
 
 ## Introduction
 
-William Liller [discovered Nova Circini 2003](https://www.cbat.eps.harvard.edu/iauc/08200/08219.html) on October 9. An [October 11 spectrum](https://www.cbat.eps.harvard.edu/iauc/08200/08221.html) showed broad Hα emission. [Pagnotta and Schaefer](https://doi.org/10.1088/0004-637X/788/2/164) identified DE Cir as a recurrence candidate. Earlier searches by [Pagnotta](https://pos.sissa.it/255/065/a3.pdf#page=10) and [Schaefer](https://arxiv.org/pdf/2511.04787#page=28) reported no prior eruption. The [preprint and data](https://doi.org/10.5281/zenodo.25320973) document the [1929 plate measurements](https://joshuawicoff.com/de-circini/).
+William Liller [discovered Nova Circini 2003](https://www.cbat.eps.harvard.edu/iauc/08200/08219.html) on October 9. An [October 11 spectrum](https://www.cbat.eps.harvard.edu/iauc/08200/08221.html) showed broad Hα emission. [Pagnotta and Schaefer](https://doi.org/10.1088/0004-637X/788/2/164) identified DE Cir as a recurrence candidate. Conflicting 2003 positions leave the identification open. Earlier searches by [Pagnotta](https://pos.sissa.it/255/065/a3.pdf#page=10) and [Schaefer](https://arxiv.org/pdf/2511.04787#page=28) reported no prior eruption. My [preprint and data](https://doi.org/10.5281/zenodo.25320973) document the [1929 plate measurements](https://joshuawicoff.com/de-circini/).
+
+[Frostig and colleagues](https://arxiv.org/abs/2612.13832) reported AT 2026lck as the eleventh observationally confirmed Galactic recurrent nova. If confirmed, DE Cir would be the 12th by that December 2026 count.
 
 ## Methods
 
@@ -125,7 +127,7 @@ I used [Gaia](https://arxiv.org/abs/1609.04153) positions and [DR4](https://arxi
 
 On March 15 the star was undetected to a photographic limit near B = 15.5. It reached B = 10.3 ± 0.3 on March 19 and faded to B = 13.7 ± 0.3 by April 3–4. These working allowances include a shared April calibration uncertainty.
 
-Four plates give the main detections. The graph includes a fifth, supporting detection on [April 6](https://starglass.cfa.harvard.edu/plate/rb00245). The first two April exposures were 47 minutes apart and nearly overlap in the graph. The [two-panel figure](https://raw.githubusercontent.com/macrogrants/skydex/5cedc8930729a9d4db2a58fcc46b79a1c514a247/findings/assets/de-circini-1929-outburst/measurements.png) also shows five limits and the positions.
+Four plates give the main detections. The graph includes a fifth, supporting detection on [April 6](https://starglass.cfa.harvard.edu/plate/rb00245). The first two April exposures were 47 minutes apart and nearly overlap in the graph. The [two-panel figure](https://raw.githubusercontent.com/dexes-org/skydex/5cedc8930729a9d4db2a58fcc46b79a1c514a247/findings/assets/de-circini-1929-outburst/measurements.png) also shows five limits and the positions.
 
 The mean position on [MF12944](https://starglass.cfa.harvard.edu/plate/mf12944), [MF12945](https://starglass.cfa.harvard.edu/plate/mf12945) and [MF12956](https://starglass.cfa.harvard.edu/plate/mf12956) lies 0.33″ from the proposed counterpart (P) and 1.73″ from its northwestern neighbor (Gaia DR4 5875274747102303616). The 68th percentile of 92 isolated comparison-star offsets is 0.64″.
 
@@ -136,3 +138,7 @@ The mean position on [MF12944](https://starglass.cfa.harvard.edu/plate/mf12944),
 The script takes the measured display offset as input. It appears in the first data row of `derived/oct2003_models.csv` in the [supplement](https://doi.org/10.5281/zenodo.25320973). Its README identifies `mon1.gif`. The display lacks an exposure header, and no 1929 spectrum is known. Original 2003 frames could test the association.
 
 [Joshua Wicoff](https://orcid.org/0009-0004-8884-2305), Independent Researcher, directed this investigation. OpenAI ChatGPT helped search the archives, identify the event, design and run tests, interpret measurements, draw figures and draft the text.
+
+## Corrections
+
+- 2027-01-01: Clarified the evidence for recurrence and added the December 2026 count. Measurements and candidate status are unchanged.

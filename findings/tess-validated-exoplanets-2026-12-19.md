@@ -370,7 +370,7 @@ On **2026-12-17 and 2026-12-18 UTC**, I audited all primary stellar, TOI, CTOI, 
    - **RAVEN (Lafarga et al. 2026 — all 7 targets):** `0` validated entries across all `7` targets.
    - **Piccinini et al. (2026) & Escolà-Rodrigo et al. (2026) (`4` targets checked: `TOI-4166`, `TOI-4417`, `TOI-6722`, `TOI-3300`) and Sharma (2026) (`TOI-4417`):** `0` matches.
    - **`auto-fpp.com` live API (`5` targets queried: `TOI-7084`, `TOI-6708`, `TOI-6779`, `TOI-4166`, `TOI-4417`):** `0` validated entries (`TOI-4417.01` appears strictly as `status = "prepared"` with null FPP/NFPP; the other four return not-found).
-   - **arXiv, Crossref, OpenAlex full-text & metadata, Zenodo (all 7 targets; DataCite also queried for `TOI-6708` & `TOI-6779`), Skydex (`macrogrants/skydex` `main`, `findings/code/`, and open PRs), & global GitHub code/repo search:** `0` competing validations, confirmations, or Skydex finding collisions. Non-blocking survey/demographic mentions (e.g., `TOI-7084` appearing in `eumemic/exoplanets` unvalidated candidate tables and broad TESS demographic lists; `TIC 467931774` appearing solely as an ancillary triage row in two unrelated Skydex eclipsing-companion code tables) were individually verified non-competing.
+   - **arXiv, Crossref, OpenAlex full-text & metadata, Zenodo (all 7 targets; DataCite also queried for `TOI-6708` & `TOI-6779`), Skydex (`dexes-org/skydex` `main`, `findings/code/`, and open PRs), & global GitHub code/repo search:** `0` competing validations, confirmations, or Skydex finding collisions. Non-blocking survey/demographic mentions (e.g., `TOI-7084` appearing in `eumemic/exoplanets` unvalidated candidate tables and broad TESS demographic lists; `TIC 467931774` appearing solely as an ancillary triage row in two unrelated Skydex eclipsing-companion code tables) were individually verified non-competing.
 
 ## Confidence & Caveats
 
@@ -389,3 +389,9 @@ On **2026-12-17 and 2026-12-18 UTC**, I audited all primary stellar, TOI, CTOI, 
 ## Reproducibility
 
 Run `python3 findings/code/tess-validated-exoplanets-2026-12-19/verify.py --offline` to verify the bundled phase-folded transit curves for all `7` planets in [`folds.json`](code/tess-validated-exoplanets-2026-12-19/folds.json) and the [`catalog.csv`](code/tess-validated-exoplanets-2026-12-19/catalog.csv) table, or omit `--offline` (`--tic <ID>` or `--all`) to download and verify public NASA MAST TESS SPOC 120-s light curves directly. Full archival technical preprints, MCMC posterior chains, contrast curves, provenance manifests, and strictly future `2026–2028` transit ephemerides are permanently archived under the seven live Zenodo DOIs linked above.
+
+## Corrections
+
+
+- 2026-12-30: **TOI-4166.01** measured again with one program, batch 8 of the catalogue, https://doi.org/10.5281/zenodo.25786379 (first published 2026-12-18, 10.5281/zenodo.25397246). Period 5.23605 d then, 5.23605 d now; radius 2.96 Earth radii then, 2.93 Earth radii now; FPP 0.53 %, NFPP below 0.0001 %. Record: https://github.com/dlab-anton/validated-exoplanets/tree/5b4c7600e0f1d062e127dd79556ffa7068f363d9/stars/TOI-4166_TIC-389777651
+- 2026-12-30: **TOI-4417.01** measured again with one program, batch 8 of the catalogue, https://doi.org/10.5281/zenodo.25786379 (first published 2026-12-18, 10.5281/zenodo.25399022). Period 5.25746 d then, 5.25746 d now; radius 3.06 Earth radii then, 2.95 Earth radii now; FPP 0.04 %, NFPP below 0.0001 %. Record: https://github.com/dlab-anton/validated-exoplanets/tree/5b4c7600e0f1d062e127dd79556ffa7068f363d9/stars/TOI-4417_TIC-208297760
